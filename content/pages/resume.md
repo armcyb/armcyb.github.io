@@ -7,8 +7,8 @@ pdf: static/Arman_Abrahamyan_Resume.pdf
 
 [armanabrahamyan8080@gmail.com](mailto:armanabrahamyan8080@gmail.com) ·
 [linkedin.com/in/armabrahamyan](https://www.linkedin.com/in/armabrahamyan/) ·
-[github.com/ArmanAbr](https://github.com/ArmanAbr) ·
-[armanabr.github.io](https://armanabr.github.io/)
+[github.com/armcyb](https://github.com/armcyb) ·
+[armcyb.github.io](https://armcyb.github.io/)
 {: .resume-contact }
 
 16-year-old offensive security student focused on Active Directory, web
@@ -51,7 +51,7 @@ internships and junior roles.
 
 ## Projects
 
-### [AD-Path-Finder](https://github.com/ArmanAbr/AD-Path-Finder) *Python*
+### [AD-Path-Finder](https://github.com/armcyb/AD-Path-Finder) *Python*
 
 - A mini-BloodHound: maps AD rights (GenericAll, WriteDacl, ForceChangePassword,
   DCSync) into a weighted graph and runs Dijkstra from any user to Domain Admin,
@@ -59,21 +59,21 @@ internships and junior roles.
 - Flags quick wins (Kerberoastable, AS-REP roastable, unconstrained delegation);
   live LDAP collection via ldap3/impacket, Graphviz export, 18 offline tests.
 
-### [SSTI-Exploiter](https://github.com/ArmanAbr/SSTI-Exploiter) *Python*
+### [SSTI-Exploiter](https://github.com/armcyb/SSTI-Exploiter) *Python*
 
 - Tells real template evaluation apart from reflection with randomized probes
   across six delimiter families, avoiding the false positives of naive `7*7` checks.
 - Fingerprints 11 template engines and builds engine-specific RCE payloads, with a
   time-based fallback for blind targets and a vulnerable Flask lab for testing.
 
-### [Sentinel](https://github.com/ArmanAbr/Sentinel) *Python*
+### [Sentinel](https://github.com/armcyb/Sentinel) *Python*
 
 - Offline GTFOBins/HackTricks rule engine that ranks ready-to-run privilege
   escalation vectors, with an optional LLM layer that re-prioritises and chains them.
 - autopwn chains nmap, feroxbuster, nikto, enum4linux-ng and searchsploit into a
   foothold report; read-only by default, authorization-gated, 18 offline tests.
 
-**Also:** [armanabr.github.io](https://armanabr.github.io/) (writeups site on a Python
+**Also:** [armcyb.github.io](https://armcyb.github.io/) (writeups site on a Python
 static site generator I wrote) · AD-Enum-Toolkit · Pentest-Automation · ESP32-S3
 drone radar (C++)
 
