@@ -1,7 +1,7 @@
 ---
 title: Resume
 heading: Arman Abrahamyan
-description: Offensive security · Penetration testing · Yerevan, Armenia
+description: Cybersecurity · Security operations · Penetration testing · Yerevan, Armenia
 pdf: static/Arman_Abrahamyan_Resume.pdf
 ---
 
@@ -13,74 +13,86 @@ pdf: static/Arman_Abrahamyan_Resume.pdf
 
 ## Summary
 
-Offensive security practitioner with 14 months of structured, hands-on training
-at Hexens across web application, Active Directory and privilege-escalation
-attacks. Member of Armenia's national team at the European Cybersecurity
-Challenge 2026, with a year of software engineering experience in .NET and MySQL.
+Cybersecurity practitioner with 14 months of hands-on security training at
+Hexens and experience in security log analysis, network traffic investigation
+and digital forensics. Represented Armenia at ECSC 2026 in Germany, defending
+services against live attacks in an Attack & Defense competition. Familiar with
+Splunk and Elastic. Currently developing S3, an AI-powered SOC analysis platform.
 
-## Skills
+## Technical skills
 
-**Web security** - End-to-end web application penetration testing:
-reconnaissance, attack-surface mapping, vulnerability discovery and manual
-exploitation across the OWASP Top 10 with Burp Suite
+**Security monitoring** - SIEM familiarity with Splunk and Elastic, plus
+knowledge of IDS/IPS, EDR and XDR
 
-**Active Directory** - LDAP enumeration, BloodHound path analysis, credential
-abuse, lateral movement, token impersonation, ACL abuse
+**Logs & forensics** - Windows Event Logs, Sysmon, Linux authentication logs,
+memory analysis with Volatility
 
-**Privilege escalation** - Linux and Windows host enumeration and escalation
+**Networking** - TCP/IP, subnetting, DNS, HTTP, VPNs, firewalls, Wireshark,
+tcpdump
 
-**Forensics & network** - Volatility, FTK Imager, Windows artifacts, Wireshark,
-tcpdump, TCP/IP, OSI model, subnetting
+**Frameworks** - MITRE ATT&CK, Cyber Kill Chain, NIST, ISO 27001 and GDPR
 
-**Reverse engineering** - Static analysis and decompilation of binaries with
-Ghidra and Cutter
+**Offensive security** - OWASP Top 10, Burp Suite, Active Directory, BloodHound,
+Windows and Linux privilege escalation
 
-**Binary exploitation** - Stack overflows, ret2libc and ROP chains on Linux with
-GDB/pwndbg and pwntools
+**Reverse engineering** - Static analysis and decompilation with Ghidra, Binary
+Ninja and IDA
 
-**Cryptography** - Applied cryptography and attacks on weak implementations,
-including classic RSA attacks
+**Programming** - Python, Bash, PowerShell, VB.NET, MySQL, REST APIs
 
-**OSINT** - Open-source intelligence gathering and target reconnaissance
-
-**Scripting & dev** - Python, Bash, PowerShell, VB.NET (.NET Framework), MySQL,
-REST APIs (Postman)
-
-## Experience
+## Professional experience
 
 ### Offensive Security Intern - Hexens *Jul 2024 - Aug 2025*
 
-- Completed the full PortSwigger Web Security Academy path and the OWASP Top 10,
-  exploiting every vulnerability class manually in Burp Suite.
-- Hunted for vulnerabilities in a private company's live applications alongside
-  team leads and fellow interns, applying the same web techniques to real targets.
-- Attacked lab Active Directory domains through LDAP enumeration, BloodHound path
-  analysis, credential abuse, lateral movement, token impersonation and ACL abuse.
-- Enumerated and escalated privileges on Linux and Windows hosts, with Python,
-  Bash and PowerShell scripts to automate enumeration and parse scan output.
-- Analysed network traffic in Wireshark and tcpdump.
+- Studied networking and packet analysis using Wireshark and tcpdump.
+- Tested live web applications with team leads and practiced manual OWASP Top 10
+  testing in PortSwigger labs.
+- Used BloodHound to trace attack paths in Active Directory labs and practiced
+  Windows and Linux privilege escalation.
+- Wrote Python, Bash and PowerShell scripts to automate enumeration and parse
+  scan results.
 
 ### Software Engineering Intern - DST (Database and Statistics Technology) *Jun 2022 - May 2023*
 
-- Built internal business tools in VB.NET on .NET Framework.
-- Designed MySQL schemas and wrote reporting and analytics queries.
-- Tested and debugged REST API endpoints in Postman; took part in code reviews
-  and sprint planning.
+- Built internal tools in VB.NET, designed MySQL schemas and wrote queries for
+  reporting and analytics.
+- Tested and debugged REST API endpoints in Postman and participated in code
+  reviews.
 
-## Competitions
+## Security projects
 
-### European Cybersecurity Challenge (ECSC) 2026, Team Armenia *Germany, Oct 2026*
+### S3 - AI-driven SOC platform *Solo project · In development*
 
-- Represented Armenia in Jeopardy and Attack & Defense CTFs: web (primary),
-  forensics, reverse engineering.
+- Building an on-premises SOC platform for air-gapped networks. It normalizes
+  security events to OCSF and applies 120+ Sigma rules mapped to MITRE ATT&CK.
+- Local LLM agents investigate alerts and cite supporting events. Deterministic
+  checks verify each verdict against stored events before acceptance.
+- Design goals include reducing false positives, resisting prompt injection
+  through log data and requiring human approval for high-impact response
+  actions.
+
+**Stack:** Python, ClickHouse, PostgreSQL, NATS, OPA, Vector, Docker
+
+### Digital forensics - Hack The Box Sherlocks and CTFs *Independent practice*
+
+- Investigated Windows Event Logs, Sysmon events and Linux authentication logs.
+  Used Volatility for memory analysis and documented findings in technical
+  writeups.
+
+## Competitions & achievements
+
+### European Cybersecurity Challenge 2026 - Team Armenia *Germany · Oct 2026*
+
+- Solved Jeopardy challenges and exploited vulnerabilities in opposing teams'
+  services during Attack & Defense. Used Suricata and Shovel to investigate
+  attacks, monitored service availability and patched our team's services.
 
 ### Students National Cyber Challenge 2026 - ISAA *Sep 2026*
 
-- 2nd place overall and 1st among juniors in the qualification round.
+- Placed 2nd among 209 participants overall and 1st among juniors in the
+  qualification round.
 
-### CyHub Armenia Non-Artificial CTF 2026 *Dec 2026*
-
-- 8th of 57 teams with six-person team AASI.
+### Hack The Box - Pro Hacker rank
 
 ## Education and languages
 
